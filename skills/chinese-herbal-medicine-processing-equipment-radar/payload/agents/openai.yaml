@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "中药材加工设备招投标商机雷达"
+display_name_en: "Chinese Herbal Medicine Processing Equipment Tender Radar"
+short_description: "中药材与饮片加工设备招中标快查，核验工艺、产能、洁净安全、交付验收和价格口径"
+description: "查询中药材净制、清洗、润药、切制、蒸煮、炒制、煅制、干燥、筛分、色选、粉碎、灭菌、包装及中药饮片生产线等设备招中标线索。默认全国近30天第1页，按需核验药材与炮制范围、工艺路线、处理能力、材质洁净、温湿度与热源、除尘安全、自动控制、安装验收和价格口径；区分单机、成套线、辅助系统、实验室设备、改造维保及二手设备，不把中药提取制剂、医院煎药、一般食品加工或药材种植采收设备默认归入。分析默认近6个月并披露样本边界，不把关键词命中当确定可投商机。"
+default_prompt: "使用 $chinese-herbal-medicine-processing-equipment-radar 查询中药材加工设备招投标商机，默认全国近30天第1页，并按需核验炮制工艺、设备范围、洁净安全、交付验收和价格口径。"
+examples_zh:
+- "查询安徽近30天中药材加工设备招投标商机，先展示第1页，并按净制洗润、切制炮制、干燥筛选、粉碎灭菌、包装和成套饮片线分类。"
+- "核验我提供的中药饮片生产线采购公告，整理药材与炮制范围、工艺路线、处理能力、材质洁净、温湿度热源、除尘安全、安装验收和价格口径。"
+- "分析中药材加工设备招中标情况，未指定时间时默认近6个月，区分单机、成套线、辅助系统、实验室设备和改造维保，并说明样本覆盖与金额可比性限制。"
+examples_en:
+- "Find Chinese herbal medicine processing equipment tender opportunities in Anhui from the past 30 days, starting with page one and grouping cleaning or moistening, cutting or processing, drying or sorting, grinding or sterilization, packaging, and complete decoction-piece lines."
+- "Check my Chinese herbal decoction-piece production line notice for stated material and processing scope, process route, capacity, contact materials and cleanliness, temperature or humidity and heat source, dust controls, installation, acceptance, and price basis."
+- "Analyze tenders and awards for Chinese herbal medicine processing equipment, defaulting to the past six calendar months when unspecified, separating standalone machines, complete lines, auxiliaries, laboratory equipment, and retrofit or maintenance while disclosing coverage and amount-comparability limits."
+interface:
+  display_name: "中药材加工设备招投标商机雷达"
+  short_description: "中药材与饮片加工设备招中标快查，核验工艺、产能、洁净安全、交付验收和价格口径"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $chinese-herbal-medicine-processing-equipment-radar 查询中药材加工设备招投标商机，默认全国近30天第1页，并按需核验炮制工艺、设备范围、洁净安全、交付验收和价格口径。"
